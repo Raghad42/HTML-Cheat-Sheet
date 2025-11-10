@@ -1,0 +1,260 @@
+     <!--HTML Text & Body Elements Cheat Sheet-->
+     <!--⚠️ Note: These examples are for learning only 
+     and do not represent an actual web page-->
+     
+<!doctype html> <!--Defines the document as HTML5-->
+<html> <!--opening tag for HTML-->
+       <!--hypertext Markup Language-->
+
+<head>
+       <!--Head elements go here-->
+       <meta charset="UTF-8">
+</head>
+
+<body>
+
+            <!--  
+            "The <body> element is where we write the content of  
+            the page so that the user can see and interact with.
+            some of the elements inside the body are :
+            -->
+
+                  <!--Heading Elements-->
+        <h1> Learning HTML</h1> <!--The main title of the page-->
+        <h2>...</h2><!--Level 2-->
+        <h3>...</h3><!--Level 3-->
+        <h4>...</h4><!--Level 4-->
+        <h5>...</h5><!--Level 5-->
+        <h6>...</h6><!--The last one and the smallest subheading (there are only six levels)-->
+
+                  <!--Paragraph Element-->
+        <p>Web developer</p><!--it helps us to write lines in the page--> 
+
+                  <!--Formatting Elements-->
+        <p><ins>Added Content</ins></p>
+        <!--(inserted )tells the browser about added content and updates-->
+
+        <p>H<sub>2</sub>o</p>
+        <!--(subscript) it appears like this(H₂O)--> 
+
+        <p>2<sup>2</sup></p>
+        <!--(superscript) it appears like this(2²)-->
+
+        <p><b>Bold text</b></p>
+        <!--(bold)it makes text bold-->  
+
+        <p><strong>Bold and Important</strong></p>
+        
+        <!--highlights important text semantically(usually shown bold)-->
+
+        <p><i>Italic text</i></p>
+        <!--(italic)it makes text italic-->
+
+        <p><em>Italic and Important</em></p> 
+        <!--(emphasis)adds semantic emphasis; usually shown in italics by default-->
+
+        <p><mark>Highlighted Text</mark></p> 
+        <!-- It highlights text-->
+
+        <p><u>Underlined Text</u></p>
+         <!--(underline)underlined text (rarely used we can replace it with css)-->
+
+        <p><small>Small Text</small></p>
+        <!--it makes the text smaller-->
+
+        <p><del>Deleted Text</del></p>
+        <!--(deleted) it deletes text-->
+
+                                  <!--Ancor Element-->
+                  <!--It allows us to add external links that users can click on-->
+                            <!--It has many attributes, such as :-->
+
+        <a href="https://elzero.org/tracks/front-end/">Click Here </a>
+        <!--(Hypertext Reference)It adds the link that the user will go to when they click-->
+
+        <a href="https://elzero.org/tracks/front-end/" target="_blank">Click Here</a>
+        <!--It determines where the link will be opened
+        _blank → opens the link in a new tab
+        _self → opens the link in the same tab (default)
+        _parent → opens the link in the parent frame (if inside an iframe)
+        _top → opens the link in the full page, overriding any frames
+        -->
+
+        <a href="Elements in Head (HTML).html" target="_blank">Another page</a>
+         <!--Use the <a> element to open another HTML page in the same project
+         by simply writing the file name (not an external URL)-->
+         
+         <a href="#Body">Go to (Body Elements)</a>
+         <!--Jump to a specific part of the same page by adding # 
+         followed by the element's id in the href attribute-->
+
+         <a href="mailto:@raghad" title="here you can send an email">Contact me</a>
+         <!--You can create a clickable email link using (mailto:) so users can contact you-->
+
+                  
+                        <!--IMG Element-->
+                        <!--This element allows us to display an image on our 
+                        website in various ways using different attributes-->
+                        <!--This is a self-closing element, that means no need 
+                        for a closing tag-->
+
+       <img src="https://elzero.org/wp-content/themes/elzero/era/imgs/plans/html.png" alt="HTML5 Logo">
+       <!-- 1. src (source): Add the image URL or file path here.
+            This can be a local path or an external link that ends
+            with an image extension such as .jpg or .png.
+            2.alt (alternative text): Add a short descriptive text that will appear
+            if the image cannot be displayed. Screen readers also use this text to improve accessibility.
+            Simply copy the full image address from another website and place it in the src attribute.  
+        -->
+
+        <img src="images.png" alt="Web development Logo">
+        <!--Add an image from the same project folder by using a relative path-->
+
+        <img src="photo/html-1024x576.jpg" alt="HTML" >                     
+        <!--Add a photo from an internal file inside the project folder--> 
+        
+        <img src="photo/html-1024x576.jpg" alt="HTML" width="100px" height="100px">
+        <!--You can set an image’s width and height attributes in HTML, but it’s not recommended.
+        It’s better to control the size with CSS, which gives more flexibility
+         and keeps content and style separate.-->
+
+
+                                    
+                                <!--Lists in HTML-->
+       <!--Lists are HTML elements that help you organize and number points in different ways-->
+                   <!--There are three main types of lists in HTML:
+                      <ul> – unordered list (bulleted).
+                      <ol> – ordered list (numbered).
+                      <dl> – description list (term & description pairs).-->
+       
+       <ul> <li>one</li>                     
+            <li>two</li>                  
+            <li>three</li> 
+       </ul> 
+       <!--Display points with bullets. Each point is added using the <li> (list item) elemen-->
+
+       <ul>   
+       <li>1</li>
+       <li>2</li>
+       <li>3
+       <ul>  
+       <li>a</li>
+       <li>b</li> 
+       <li>c</li>
+       </u> </li>
+       </ul> 
+       <!--A nested <ul> is a list placed inside a list item <li>, often used to add sub-points under a main point-->
+
+       <ol>
+       <li>Git</li>
+       <li>and</li>
+       <li>GitHub</li>
+       </ol>
+       <!--Uses the same syntax rules as <ul>, both for normal lists and nested lists-->
+             
+       <!--OL Attributes-->
+       <ol reversed>
+       <li>Git</li>
+       <li>and</li>
+       <li>GitHub</li>
+       </ol>
+       <!--Using the (reversed) attribute makes a numbered list count backwards-->
+
+       <ol start="8">
+       <li>Git</li>
+       <li>and</li>
+       <li>GitHub</li>
+       </ol>
+       <!--Using the (start) attribute sets the starting number of a numbered list-->   
+       
+       <ol type="A">
+       <li>Git</li> 
+       <li>and</li>
+       <li>GitHub</li>     
+       </ol>
+       <!--The (type) attribute determines the numbering style of an <ol> list-->
+
+       <ol>
+       <li value="8">Git</li> 
+       <li>and</li>
+       <li>GitHub</li>       
+       </ol>
+       <!--The (value) attribute works like the start attribute, 
+       but instead of setting the starting number for the whole <ol>, it sets a custom number for a specific <li>-->
+          
+       <dl>
+       <dt>Engineer</dt> <!--Description term-->
+       <dd>Superhuman</dd><!--Description of the term -->
+       </dl>
+       <!--It is rarely used. It is meant to list terms <dt> along with their definitions or descriptions <dd>-->
+ 
+
+
+                            
+
+
+                    <!--Global Attributes (we can use it with any element)-->
+                    <!--You may notice some Arabic words; they are included
+                            only for explanation purposes-->    
+                    
+       <p title="photo">click here</p>
+       <!-- The word “photo” appears when you hover the mouse over the sentence. -->
+       <p lang="ar">انا عربي </p>
+       <!-- It specifies the language of the content for the browser. -->
+       <p dir="rtl">نص عربي من اليمين لليسار</p>
+       <p dir="ltr">English text from left-to-right</p>  
+       <!-- It specifies the text direction for the browser. --> 
+       <p translate="yes" >يمكنك ترجمته </p>
+       <!-- It tells the browser if the text can automatically be translated. -->
+       <p hidden>you won't see me</p>
+       <!-- It’s used to hide elements from the user. -->
+       <img src="" alt="" draggable="no">
+       <!-- It controls the ability to drag elements. -->
+       <p contenteditable="true"> you can edit me</p>
+       <!-- It lets the user edit the text, but the original file remains unchanged. -->
+       <button accesskey="R"onclick="alert('Saved!')">Save</button>
+       <!-- It links a keyboard key to an element; pressing it activates the element and runs its event. -->
+       <input type="text" tabindex="1" placeholder="أول حقل" >
+       <p tabindex="2">ثاني حقل</p>
+       <!-- It determines where the Tab key will move the focus on the page. -->
+       <p id="Body">Body Elements</p>
+       <!-- Id provides a unique identifier for an element, so you can link to it with <a>
+       and target it later with CSS or JavaScript. -->
+
+         <!-- some notes:
+         1- To make your page more professional and accessible,use <h1> only once per page. 
+         2- Using <del> shows edits transparently, which builds trust with users and browsers. 
+         3- Not all browsers fully support the translate and accesskey attributes, so use them with caution.
+         4- The accesskey attribute may conflict with keyboard shortcuts or abbreviations, so apply it carefully. 
+         5- The anchor element <a> is an inline element, so multiple anchors will appear next to each other.  
+         6- Type (lorem + Tab) to generate random placeholder text for practice.  
+         7- Adding an image with the correct path: 
+         a)Same folder: just write the file name as line 110
+         b)Inside a sub-folder: write the folder name+(/)+file name as line 113
+         c)One level up (outside current folder): start with ../ for every step back
+          e.g. ../photo.jpg or ../../photo.jpg if you need two levels.
+          -->
+</body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</html> <!--closing tag for HTML-->
