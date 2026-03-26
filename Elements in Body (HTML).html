@@ -117,7 +117,20 @@
         <!--You can set an image’s width and height attributes in HTML, but it’s not recommended.
         It’s better to control the size with CSS, which gives more flexibility
          and keeps content and style separate.-->
-
+         <img src="photo/html-1024x576.jpg" decoding="async">
+         <!--The decoding attribute helps control how an image is displayed while the page is loading
+          - async:The image is decoded after the page starts loading, without blocking the page.
+          - sync: The image is decoded during page loading and may slow down rendering.
+          - auto: The browser chooses the best option automatically.-->
+          <img scr="photo/html-1024x576.jpg" loading="eager">
+          <!--The loading attribute controls when the browser loads an image and displays to the user.
+          - lazy: Loads the image when the user scrolls to it.
+          (Not suitable for logos, hero images, or important images at the top of the page)
+          - eager: Loads the image immediately with the page. -->
+          <img src="https://placehold.co/50x50/11f02f/ebf0f2/?text=50x50">
+          <!--A placeholder website helps you generate temporary images We place the link in this format
+           link / width x height / background-color / text-color ? text=your-text -->
+          
 
                                     
                                 <!--Lists in HTML-->
@@ -136,7 +149,7 @@
        <ul>   
        <li>1</li>
        <li>2</li>
-       <li>3
+       <li>3 <!--Unclosed <li> tags create nested lists and change the numbering.-->
        <ul>  
        <li>a</li>
        <li>b</li> 
@@ -188,7 +201,44 @@
        </dl>
        <!--It is rarely used. It is meant to list terms <dt> along with their definitions or descriptions <dd>-->
  
+       <hr>
+       <!--The <hr> element is used to separate a page into different sectionse ,we can control its design & color
+       using CSS,It doesn’t need a closing tag; we just place it between the parts we want to separate.-->
 
+                                             
+       
+                                              <!-- Tables in HTML  -->
+                      <!-- <table> is used to organize and display data in rows and columns
+                          It has three main parts: <thead>, <tbody>, and <tfoot>.  -->
+     <table> 
+     <caption>  <!-- provides a title for the table --> </caption>
+     <thead>    <!-- the header of the table -->
+     <tr>       <!--  represents a single row in the table -->
+     <td>       <!--  table data cell --> </td>
+     <th>      <!-- defines a header cell in a table, typically used with <thead> --></th>
+     </tr>   
+     </thead>
+
+     <tbody> <!-- contains the main data rows of the table -->
+     <tr> <td></td></tr>
+     </tbody>
+
+     <tfoot><!-- the footer of the table (can be omitted) -->
+     <tr><td></td></tr>
+     </tfoot>                  
+     </table>
+
+               <!-- Merging table cells using colspan and rowspan -->
+     <tfoot>  
+     <tr>
+     <td colspan="2"> Total:</td> <!--horizontal merging (columns ➜) -->
+     <td>11</td>
+     <td rowspan="2"> total</td> <!--vertical merging (rows ⬇) -->
+     <td>11</td>
+     </tr>
+     </tfoot>
+
+      
 
                             
 
@@ -220,6 +270,9 @@
        <p id="Body">Body Elements</p>
        <!-- Id provides a unique identifier for an element, so you can link to it with <a>
        and target it later with CSS or JavaScript. -->
+
+
+       
 
          <!-- some notes:
          1- To make your page more professional and accessible,use <h1> only once per page. 
