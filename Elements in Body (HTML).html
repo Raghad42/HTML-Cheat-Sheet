@@ -1,105 +1,106 @@
-     <!--HTML Text & Body Elements Cheat Sheet-->
-     <!--⚠️ Note: These examples are for learning only 
+<!--HTML Text & Body Elements Cheat Sheet-->
+<!--⚠️ Note: These examples are for learning only 
      and do not represent an actual web page-->
-     
+
 <!doctype html> <!--Defines the document as HTML5-->
-<html> <!--opening tag for HTML-->
-       <!--hypertext Markup Language-->
+<html lang="en"> <!--opening tag for HTML , we add (lang) to specify the language of the page content
+to improve accessibility and help browsers & search engines understand the page languag . -->
+
 
 <head>
-       <!--Head elements go here-->
-       <meta charset="UTF-8">
+     <!--Head elements go here-->
+     <meta charset="UTF-8">
 </head>
 
 <body>
 
-            <!--  
+     <!--  
             "The <body> element is where we write the content of  
             the page so that the user can see and interact with.
             some of the elements inside the body are :
             -->
 
-                  <!--Heading Elements-->
-        <h1> Learning HTML</h1> <!--The main title of the page-->
-        <h2>...</h2><!--Level 2-->
-        <h3>...</h3><!--Level 3-->
-        <h4>...</h4><!--Level 4-->
-        <h5>...</h5><!--Level 5-->
-        <h6>...</h6><!--The last one and the smallest subheading (there are only six levels)-->
+     <!--Heading Elements-->
+     <h1> Learning HTML</h1> <!--The main title of the page-->
+     <h2>...</h2><!--Level 2-->
+     <h3>...</h3><!--Level 3-->
+     <h4>...</h4><!--Level 4-->
+     <h5>...</h5><!--Level 5-->
+     <h6>...</h6><!--The last one and the smallest subheading (there are only six levels)-->
 
-                  <!--Paragraph Element-->
-        <p>Web developer</p><!--it helps us to write lines in the page--> 
+     <!--Paragraph Element-->
+     <p>Web developer</p><!--it helps us to write lines in the page-->
 
-                  <!--Formatting Elements-->
-        <p><ins>Added Content</ins></p>
-        <!--(inserted )tells the browser about added content and updates-->
+     <!--Formatting Elements-->
+     <p><ins>Added Content</ins></p>
+     <!--(inserted )tells the browser about added content and updates-->
 
-        <p>H<sub>2</sub>o</p>
-        <!--(subscript) it appears like this(H₂O)--> 
+     <p>H<sub>2</sub>o</p>
+     <!--(subscript) it appears like this(H₂O)-->
 
-        <p>2<sup>2</sup></p>
-        <!--(superscript) it appears like this(2²)-->
+     <p>2<sup>2</sup></p>
+     <!--(superscript) it appears like this(2²)-->
 
-        <p><b>Bold text</b></p>
-        <!--(bold)it makes text bold-->  
+     <p><b>Bold text</b></p>
+     <!--(bold)it makes text bold-->
 
-        <p><strong>Bold and Important</strong></p>
-        
-        <!--highlights important text semantically(usually shown bold)-->
+     <p><strong>Bold and Important</strong></p>
 
-        <p><i>Italic text</i></p>
-        <!--(italic)it makes text italic-->
+     <!--highlights important text semantically(usually shown bold)-->
 
-        <p><em>Italic and Important</em></p> 
-        <!--(emphasis)adds semantic emphasis; usually shown in italics by default-->
+     <p><i>Italic text</i></p>
+     <!--(italic)it makes text italic-->
 
-        <p><mark>Highlighted Text</mark></p> 
-        <!-- It highlights text-->
+     <p><em>Italic and Important</em></p>
+     <!--(emphasis)adds semantic emphasis; usually shown in italics by default-->
 
-        <p><u>Underlined Text</u></p>
-         <!--(underline)underlined text (rarely used we can replace it with css)-->
+     <p><mark>Highlighted Text</mark></p>
+     <!-- It highlights text-->
 
-        <p><small>Small Text</small></p>
-        <!--it makes the text smaller-->
+     <p><u>Underlined Text</u></p>
+     <!--(underline)underlined text (rarely used we can replace it with css)-->
 
-        <p><del>Deleted Text</del></p>
-        <!--(deleted) it deletes text-->
+     <p><small>Small Text</small></p>
+     <!--it makes the text smaller-->
 
-                                  <!--Ancor Element-->
-                  <!--It allows us to add external links that users can click on-->
-                            <!--It has many attributes, such as :-->
+     <p><del>Deleted Text</del></p>
+     <!--(deleted) it deletes text-->
 
-        <a href="https://elzero.org/tracks/front-end/">Click Here </a>
-        <!--(Hypertext Reference)It adds the link that the user will go to when they click-->
+     <!--Ancor Element-->
+     <!--It allows us to add external links that users can click on-->
+     <!--It has many attributes, such as :-->
 
-        <a href="https://elzero.org/tracks/front-end/" target="_blank">Click Here</a>
-        <!--It determines where the link will be opened
+     <a href="https://elzero.org/tracks/front-end/">Click Here </a>
+     <!--(Hypertext Reference)It adds the link that the user will go to when they click-->
+
+     <a href="https://elzero.org/tracks/front-end/" target="_blank">Click Here</a>
+     <!--It determines where the link will be opened
         _blank → opens the link in a new tab
         _self → opens the link in the same tab (default)
         _parent → opens the link in the parent frame (if inside an iframe)
         _top → opens the link in the full page, overriding any frames
         -->
 
-        <a href="Elements in Head (HTML).html" target="_blank">Another page</a>
-         <!--Use the <a> element to open another HTML page in the same project
+     <a href="Elements in Head (HTML).html" target="_blank">Another page</a>
+     <!--Use the <a> element to open another HTML page in the same project
          by simply writing the file name (not an external URL)-->
-         
-         <a href="#Body">Go to (Body Elements)</a>
-         <!--Jump to a specific part of the same page by adding # 
+
+     <a href="#Body">Go to (Body Elements)</a>
+     <!--Jump to a specific part of the same page by adding # 
          followed by the element's id in the href attribute-->
 
-         <a href="mailto:@raghad" title="here you can send an email">Contact me</a>
-         <!--You can create a clickable email link using (mailto:) so users can contact you-->
+     <a href="mailto:@raghad" title="here you can send an email">Contact me</a>
+     <!--You can create a clickable email link using (mailto:) so users can contact you-->
 
-                  
-                        <!--IMG Element-->
-                        <!--This element allows us to display an image on our 
+
+     <!--IMG Element-->
+     <!--This element allows us to display an image on our 
                         website in various ways using different attributes-->
-                        <!--This is a self-closing element, that means no need 
+     <!--This is a self-closing element, that means no need 
                         for a closing tag-->
 
-       <img src="https://elzero.org/wp-content/themes/elzero/era/imgs/plans/html.png" alt="HTML5 Logo">
-       <!-- 1. src (source): Add the image URL or file path here.
+     <img src="https://elzero.org/wp-content/themes/elzero/era/imgs/plans/html.png" alt="HTML5 Logo">
+     <!-- 1. src (source): Add the image URL or file path here.
             This can be a local path or an external link that ends
             with an image extension such as .jpg or .png.
             2.alt (alternative text): Add a short descriptive text that will appear
@@ -107,174 +108,417 @@
             Simply copy the full image address from another website and place it in the src attribute.  
         -->
 
-        <img src="images.png" alt="Web development Logo">
-        <!--Add an image from the same project folder by using a relative path-->
+     <img src="images.png" alt="Web development Logo">
+     <!--Add an image from the same project folder by using a relative path-->
 
-        <img src="photo/html-1024x576.jpg" alt="HTML" >                     
-        <!--Add a photo from an internal file inside the project folder--> 
-        
-        <img src="photo/html-1024x576.jpg" alt="HTML" width="100px" height="100px">
-        <!--You can set an image’s width and height attributes in HTML, but it’s not recommended.
+     <img src="photo/html-1024x576.jpg" alt="HTML">
+     <!--Add a photo from an internal file inside the project folder-->
+
+     <img src="photo/html-1024x576.jpg" alt="HTML" width="100px" height="100px">
+     <!--You can set an image’s width and height attributes in HTML, but it’s not recommended.
         It’s better to control the size with CSS, which gives more flexibility
          and keeps content and style separate.-->
-         <img src="photo/html-1024x576.jpg" decoding="async">
-         <!--The decoding attribute helps control how an image is displayed while the page is loading
+     <img src="photo/html-1024x576.jpg" decoding="async">
+     <!--The decoding attribute helps control how an image is displayed while the page is loading
           - async:The image is decoded after the page starts loading, without blocking the page.
           - sync: The image is decoded during page loading and may slow down rendering.
           - auto: The browser chooses the best option automatically.-->
-          <img scr="photo/html-1024x576.jpg" loading="eager">
-          <!--The loading attribute controls when the browser loads an image and displays to the user.
+     <img scr="photo/html-1024x576.jpg" loading="eager">
+     <!--The loading attribute controls when the browser loads an image and displays to the user.
           - lazy: Loads the image when the user scrolls to it.
           (Not suitable for logos, hero images, or important images at the top of the page)
           - eager: Loads the image immediately with the page. -->
-          <img src="https://placehold.co/50x50/11f02f/ebf0f2/?text=50x50">
-          <!--A placeholder website helps you generate temporary images We place the link in this format
+     <img src="https://placehold.co/50x50/11f02f/ebf0f2/?text=50x50">
+     <!--A placeholder website helps you generate temporary images We place the link in this format
            link / width x height / background-color / text-color ? text=your-text -->
-          
+     <picture>
+          <source srcset="C:\Users\c-road\Desktop\HTML-Tasks\Barcelona, Spain.jpg" media="max-width:80px 
+           type=" image\jpeg">
+          <img src="C:\Users\c-road\Desktop\HTML-Tasks\Barcelona, Spain.jpg" alt=" spain">
+     </picture>
+     <!--helps the browser displays the most suitable image depending on the screen size or device type 
+     (phone, tablet, desktop...) to improve responsive design.
+     srcset: specifies the image source/path.
+     media: sets the condition for when each image should be displayed.
+     type: specifies the image type such as jpg, png, webp...
+     <img>: fallback image in case the browser does not support the previous sources. -->
 
-                                    
-                                <!--Lists in HTML-->
-       <!--Lists are HTML elements that help you organize and number points in different ways-->
-                   <!--There are three main types of lists in HTML:
+
+
+     <!--Lists in HTML-->
+     <!--Lists are HTML elements that help you organize and number points in different ways-->
+     <!--There are three main types of lists in HTML:
                       <ul> – unordered list (bulleted).
                       <ol> – ordered list (numbered).
                       <dl> – description list (term & description pairs).-->
-       
-       <ul> <li>one</li>                     
-            <li>two</li>                  
-            <li>three</li> 
-       </ul> 
-       <!--Display points with bullets. Each point is added using the <li> (list item) elemen-->
 
-       <ul>   
-       <li>1</li>
-       <li>2</li>
-       <li>3 <!--Unclosed <li> tags create nested lists and change the numbering.-->
-       <ul>  
-       <li>a</li>
-       <li>b</li> 
-       <li>c</li>
-       </u> </li>
-       </ul> 
-       <!--A nested <ul> is a list placed inside a list item <li>, often used to add sub-points under a main point-->
+     <ul>
+          <li>one</li>
+          <li>two</li>
+          <li>three</li>
+     </ul>
+     <!--Display points with bullets. Each point is added using the <li> (list item) elemen-->
 
-       <ol>
-       <li>Git</li>
-       <li>and</li>
-       <li>GitHub</li>
-       </ol>
-       <!--Uses the same syntax rules as <ul>, both for normal lists and nested lists-->
-             
-       <!--OL Attributes-->
-       <ol reversed>
-       <li>Git</li>
-       <li>and</li>
-       <li>GitHub</li>
-       </ol>
-       <!--Using the (reversed) attribute makes a numbered list count backwards-->
+     <ul>
+          <li>1</li>
+          <li>2</li>
+          <li>3 <!--Unclosed <li> tags create nested lists and change the numbering.-->
+               <ul>
+                    <li>a</li>
+                    <li>b</li>
+                    <li>c</li>
+                    </u>
+          </li>
+     </ul>
+     <!--A nested <ul> is a list placed inside a list item <li>, often used to add sub-points under a main point-->
 
-       <ol start="8">
-       <li>Git</li>
-       <li>and</li>
-       <li>GitHub</li>
-       </ol>
-       <!--Using the (start) attribute sets the starting number of a numbered list-->   
-       
-       <ol type="A">
-       <li>Git</li> 
-       <li>and</li>
-       <li>GitHub</li>     
-       </ol>
-       <!--The (type) attribute determines the numbering style of an <ol> list-->
+     <ol>
+          <li>Git</li>
+          <li>and</li>
+          <li>GitHub</li>
+     </ol>
+     <!--Uses the same syntax rules as <ul>, both for normal lists and nested lists-->
 
-       <ol>
-       <li value="8">Git</li> 
-       <li>and</li>
-       <li>GitHub</li>       
-       </ol>
-       <!--The (value) attribute works like the start attribute, 
+     <!--OL Attributes-->
+     <ol reversed>
+          <li>Git</li>
+          <li>and</li>
+          <li>GitHub</li>
+     </ol>
+     <!--Using the (reversed) attribute makes a numbered list count backwards-->
+
+     <ol start="8">
+          <li>Git</li>
+          <li>and</li>
+          <li>GitHub</li>
+     </ol>
+     <!--Using the (start) attribute sets the starting number of a numbered list-->
+
+     <ol type="A">
+          <li>Git</li>
+          <li>and</li>
+          <li>GitHub</li>
+     </ol>
+     <!--The (type) attribute determines the numbering style of an <ol> list-->
+
+     <ol>
+          <li value="8">Git</li>
+          <li>and</li>
+          <li>GitHub</li>
+     </ol>
+     <!--The (value) attribute works like the start attribute, 
        but instead of setting the starting number for the whole <ol>, it sets a custom number for a specific <li>-->
-          
-       <dl>
-       <dt>Engineer</dt> <!--Description term-->
-       <dd>Superhuman</dd><!--Description of the term -->
-       </dl>
-       <!--It is rarely used. It is meant to list terms <dt> along with their definitions or descriptions <dd>-->
- 
-       <hr>
-       <!--The <hr> element is used to separate a page into different sectionse ,we can control its design & color
+
+     <dl>
+          <dt>Engineer</dt> <!--Description term-->
+          <dd>Superhuman</dd><!--Description of the term -->
+     </dl>
+     <!--It is rarely used. It is meant to list terms <dt> along with their definitions or descriptions <dd>-->
+
+     <hr>
+     <!--The <hr> element is used to separate a page into different sectionse ,we can control its design & color
        using CSS,It doesn’t need a closing tag; we just place it between the parts we want to separate.-->
 
-                                             
-       
-                                              <!-- Tables in HTML  -->
-                      <!-- <table> is used to organize and display data in rows and columns
+
+
+     <!-- Tables in HTML  -->
+     <!-- <table> is used to organize and display data in rows and columns
                           It has three main parts: <thead>, <tbody>, and <tfoot>.  -->
-     <table> 
-     <caption>  <!-- provides a title for the table --> </caption>
-     <thead>    <!-- the header of the table -->
-     <tr>       <!--  represents a single row in the table -->
-     <td>       <!--  table data cell --> </td>
-     <th>      <!-- defines a header cell in a table, typically used with <thead> --></th>
-     </tr>   
-     </thead>
+     <table>
+          <caption> <!-- provides a title for the table --> </caption>
+          <thead> <!-- the header of the table -->
+               <tr> <!--  represents a single row in the table -->
+                    <td> <!--  table data cell --> </td>
+                    <th> <!-- defines a header cell in a table, typically used with <thead> --></th>
+               </tr>
+          </thead>
 
-     <tbody> <!-- contains the main data rows of the table -->
-     <tr> <td></td></tr>
-     </tbody>
+          <tbody> <!-- contains the main data rows of the table -->
+               <tr>
+                    <td></td>
+               </tr>
+          </tbody>
 
-     <tfoot><!-- the footer of the table (can be omitted) -->
-     <tr><td></td></tr>
-     </tfoot>                  
+          <tfoot><!-- the footer of the table (can be omitted) -->
+               <tr>
+                    <td></td>
+               </tr>
+          </tfoot>
      </table>
 
-               <!-- Merging table cells using colspan and rowspan -->
-     <tfoot>  
-     <tr>
-     <td colspan="2"> Total:</td> <!--horizontal merging (columns ➜) -->
-     <td>11</td>
-     <td rowspan="2"> total</td> <!--vertical merging (rows ⬇) -->
-     <td>11</td>
-     </tr>
+     <!-- Merging table cells using colspan and rowspan -->
+     <tfoot>
+          <tr>
+               <td colspan="2"> Total:</td> <!--horizontal merging (columns ➜) -->
+               <td>11</td>
+               <td rowspan="2"> total</td> <!--vertical merging (rows ⬇) -->
+               <td>11</td>
+          </tr>
      </tfoot>
 
-      
 
-                            
+     <span></span> <!-- is an inline element used to isolate a single word 
+                    or part of text so it can be styled using CSS -->
+
+     <br> <!-- is a self-closing inline element used to insert
+           a line break (start a new line) -->
 
 
-                    <!--Global Attributes (we can use it with any element)-->
-                    <!--You may notice some Arabic words; they are included
-                            only for explanation purposes-->    
-                    
-       <p title="photo">click here</p>
-       <!-- The word “photo” appears when you hover the mouse over the sentence. -->
-       <p lang="ar">انا عربي </p>
-       <!-- It specifies the language of the content for the browser. -->
-       <p dir="rtl">نص عربي من اليمين لليسار</p>
-       <p dir="ltr">English text from left-to-right</p>  
-       <!-- It specifies the text direction for the browser. --> 
-       <p translate="yes" >يمكنك ترجمته </p>
-       <!-- It tells the browser if the text can automatically be translated. -->
-       <p hidden>you won't see me</p>
-       <!-- It’s used to hide elements from the user. -->
-       <img src="" alt="" draggable="no">
-       <!-- It controls the ability to drag elements. -->
-       <p contenteditable="true"> you can edit me</p>
-       <!-- It lets the user edit the text, but the original file remains unchanged. -->
-       <button accesskey="R"onclick="alert('Saved!')">Save</button>
-       <!-- It links a keyboard key to an element; pressing it activates the element and runs its event. -->
-       <input type="text" tabindex="1" placeholder="أول حقل" >
-       <p tabindex="2">ثاني حقل</p>
-       <!-- It determines where the Tab key will move the focus on the page. -->
-       <p id="Body">Body Elements</p>
-       <!-- Id provides a unique identifier for an element, so you can link to it with <a>
+     <div>
+          <h1> Football Game </h1>
+          <p> celebrate & share the joy of winning</p>
+     </div>
+     <!--<div> is like a container in HTML. We use it to group elements & organize
+    the webpage into sections, which makes styling & editing much easier-->
+
+
+
+
+     <div class=""></div>
+     <!--class is used to classify <div> elements when we have more than one.
+If we give multiple elements the same class name, the program will treat them
+as one group, so any styling applied to the class will affect all of them. -->
+
+
+
+     <!--HTML Entities-->
+
+     <p> &lt; p &gt;</p>
+     <!--  We Use HTML Entities to show special symbols like <, >, & on your page 
+ <: &lt;
+ >: &gt; .....etc (you can search in google for more) -->
+
+
+     <!--Semantic Elements-->
+     <!--elements that give meaning to parts of the webpage without relying on class names in div
+     elements.They improve SEO and make the code easier for developers to read and understand.-->
+     <!--Some important ones: -->
+     <header> Represents the top section of a webpage </header>
+     <nav> Contains navigation links </nav>
+     <main> Represents the main content </main>
+     <section> Defines a section of content </section>
+     <article> Represents independent, self-contained content </article>
+     <aside class="sidebar"> Contains related or side content </aside>
+     <footer> Represents the bottom section of a webpage </footer>
+
+
+
+
+     <!--Audio Element-->
+     <audio></audio> <!--The <audio> tag is used to add sound to a web page-->
+     <audio src=""></audio><!--We can add the audio file path directly inside the <audio> tag using src-->
+     <audio>
+          <source src="" type="">
+     </audio>
+     <!--Another way to add audio is by using <source>.You can add multiple file paths with different types-->
+     <audio controls autoplay loop muted></audio>
+     <!--
+     controls: show buttons.
+     autoplay: play automatically (may be blocked by many browsers)
+     loop: repeat audio.
+     muted: no sound.
+     -->
+
+
+     <!--Video Element-->
+     <video></video><!--the <video> tag is used to add video to a web page-->
+     <video src=""></video><!--We can add the video file path directly inside the <video> tag using src-->
+     <video>
+          <source src="" type="">
+          </soruce>
+     </video>
+     <!--Another way to add video is by using <source>.You can add multiple file paths with different types-->
+     <video controls width="" height="" autoplay muted loop poster=""></video>
+     <!--
+     controls,autoplay,muted & loop : Work the same as in the <audio> element.
+     width & height: Set the video dimensions.
+     poster: sets a thumbnail image displayed before and while the video is loading.
+     -->
+     <track src="" kind="" srclang="" lable="">
+     <!--
+     <track> is used inside the <video> element to add text tracks such as subtitles, captions, or translations
+     (helping people with hearing disabilities).
+     Attributes:
+    - src: specifies the path to the .vtt file
+    - kind: specifies the type of text track (subtitles, captions, descriptions, etc.)
+    - srclang: specifies the language of the track based on (ISO 639-1) standard.
+    - label: the name shown to the user in the video player
+     -->
+
+
+
+
+     <!--Form Element-->
+     <form></form> <!--<form>: used to collect user input.-->
+     <form action="" method="" novalidate target="_blank"></form>
+     <!-- action: Determines where the data will be sent (the URL or file on the server).
+     method: Determines how the data is sent to the server (GET or POST).
+     novalidate: Allows form submission without validating the input.
+      target="_blank": Opens the response in a new tab so the entered data remains on the original page.  -->
+     <div>
+          <input type="">
+          <!--<input> used inside <form> to collect user input.
+     The "type" attribute specifies the input type such as text, password, email, submit
+     color,reset,hidden,file,search,time,month,date,url, button,tel. -->
+          <input required value="" placeholder="">
+          <!-- 
+     required: makes the field mandatory.
+     placeholder: shows a hint inside the input field.
+     value: sets a default value in the field.
+     -->
+          <input name="">
+          <!--
+     name: Used to identify the data sent to the backend.
+     -->
+          <input type="number" min="" max="">
+          <!--It allows users to input a number with defined minimum and maximum limits. -->
+          <input type="range" min="" max="" step="" value="">
+          <!--It allows users to choose a value within a defined range, with a default value and step increments.-->
+          <input readonly disabled>
+          <!-- readonly: lets users see the value but prevents editing, and the data is still sent to the backend.
+      disabled:prevents user interaction and, unlike readonly, its value is not sent with the form submission.  -->
+          <input autofocus>
+          <!--sets focus on an input field when the page loads-->
+          <input minlength="" maxlength="">
+          <!--minlength and maxlength define the minimum and maximum number of characters 
+      allowed in an input field, such as a password .-->
+          <input type="radio" checked id="">
+          <lablel for=""></lablel>
+          <!--
+      radio: Allows the user to select only one option from a group of choices.
+      checked: Sets a default selected option, while still allowing the user to change it.
+      id: Provides a unique identifier for the element, often used for linking with labels or JavaScript.
+      for: Connects the label to an input element by matching the id of that input.
+      -->
+          <input type="checkbox" checked id="">
+          <!-- Similar to radio buttons, but allows multiple selections instead of just one.-->
+          <input list="R">
+          <datalist id="R">
+               <option value=""></option>
+          </datalist>
+          <!--provides a searchable list, linked by the input’s list attribute and the datalist’s id. -->
+     </div>
+     <br>
+     <div>
+          <lable></lable>
+          <!--is used to describe an input field inside a form.-->
+          <label for=""></label>
+          <select name="" id="" multiple>
+               <optgroup label="">
+                    <option value="" selected></option>
+               </optgroup>
+          </select>
+          <!--
+     Select Element: Allows the user to choose from a list of options.
+     Multiple Attribute: Allows the user to select more than one option.
+     Optgroup Element: Used to group related options within the list.
+     Option Element: Represents a single item in the dropdown list.
+     Selected Attribute: Sets an option to be selected by default, with the ability to change it.
+     -->
+          <textarea name="" cols="" rows=""></textarea>
+          <!--Used for multi-line text input, with size controlled by rows and cols -->
+     </div>
+     <br>
+
+
+
+
+
+     <!--Miscellaneous HTML Elements-->
+
+     <q> Be Happy</q>
+     <!--used to define a short inline quotation, and the browser automatically adds quotation marks.-->
+     <blockquote>Be Happy</blockquote>
+     <!--used for long quotations on a separate line, unlike <q> for short inline quotes. -->
+     <button> </button>
+     <!-- used to create a clickable button, usually for JavaScript actions. -->
+     <wbr> <!-- allows the browser to break long text into a new line when needed. -->
+     <bdi> </bdi>
+     <!--isolates a part of text that may have a different text direction. -->
+     <code></code>
+     <!-- used to display code snippets inside a webpage. -->
+     <pre></pre>
+     <!-- shows text with all spaces and formatting preserved.-->
+     <iframe src="" width="" height=""></iframe>
+     <!--embeds another webpage inside the current page and can be resized.-->
+     <ruby>
+          東京
+          <rp>(</rp>
+          <rt>とうきょう</rt>
+          <rp>)</rp>
+     </ruby>
+     <!--
+    <ruby>: used to display extra text above or beside the main text, usually for pronunciation or explanation purposes.
+    Commonly used with Asian languages in educational websites.
+    <rt>: contains the pronunciation/explanation text.
+    <rp>: provides parentheses for browsers that do not support ruby annotations.
+    -->
+
+     <data value="JOD">دينار أردني</data>
+     <data value="JOD">د.أ</data>
+     <data value="JOD">JD</data>
+     <!--<data>: links visible content with a machine-readable value.-->
+
+
+     <!--Accessibility-->
+     <!--an important concept helps make websites affordable and usable for people with disabilities and for all users.
+     It can be checked using Lighthouse in inspect tools .Its issues are not always the same;
+     sometimes they are related to colors, design, semantic elements, contrast, and more.-->
+
+
+     <div role="checkbox" aria-checked="false" aria-labelledby="Engineer" tabindex="0"></div>
+     <label id="Engineer">Engineering departments </label>
+     <div tabindex="0"> Computer Engineering</div>
+     <div tabindex="0"> Civil Engineering</div>
+     <!-- sometimes we create custom elements with JavaScript for more complex 
+    designs as above ,but we should still keep them accessible and readable
+    for screen readers so people with disabilities can use them easily. -->
+
+
+
+
+
+
+
+     <!--Global Attributes (we can use it with any element)-->
+     <!--You may notice some Arabic words; they are included
+                            only for explanation purposes-->
+
+     <p title="photo">click here</p>
+     <!-- The word “photo” appears when you hover the mouse over the sentence. -->
+     <p lang="ar">انا عربي </p>
+     <!-- It specifies the language of the content for the browser. -->
+     <p dir="rtl">نص عربي من اليمين لليسار</p>
+     <p dir="ltr">English text from left-to-right</p>
+     <!-- It specifies the text direction for the browser. -->
+     <p translate="yes">يمكنك ترجمته </p>
+     <!-- It tells the browser if the text can automatically be translated. -->
+     <p hidden>you won't see me</p>
+     <!-- It’s used to hide elements from the user. -->
+     <img src="" alt="" draggable="no">
+     <!-- It controls the ability to drag elements. -->
+     <p contenteditable="true"> you can edit me</p>
+     <!-- It lets the user edit the text, but the original file remains unchanged. -->
+     <button accesskey="R" onclick="alert('Saved!')">Save</button>
+     <!-- It links a keyboard key to an element; pressing it activates the element and runs its event. -->
+     <input type="text" tabindex="1" placeholder="أول حقل">
+     <p tabindex="2">ثاني حقل</p>
+     <!-- It determines where the Tab key will move the focus on the page. -->
+     <p id="Body">Body Elements</p>
+     <!-- Id provides a unique identifier for an element, so you can link to it with <a>
        and target it later with CSS or JavaScript. -->
 
 
-       
+     <!--New HTML Feature-->
+     <install></install>
+     <!--Install feature: allows the user to install the website as an app instead of using long JavaScript setup. 
+       It is still under development and not fully supported by all browsers.-->
 
-         <!-- some notes:
+
+
+
+     <!-- 
+         some notes:
          1- To make your page more professional and accessible,use <h1> only once per page. 
          2- Using <del> shows edits transparently, which builds trust with users and browsers. 
          3- Not all browsers fully support the translate and accesskey attributes, so use them with caution.
@@ -286,7 +530,7 @@
          b)Inside a sub-folder: write the folder name+(/)+file name as line 113
          c)One level up (outside current folder): start with ../ for every step back
           e.g. ../photo.jpg or ../../photo.jpg if you need two levels.
-          -->
+      -->
 </body>
 
 

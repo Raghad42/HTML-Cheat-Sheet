@@ -1,33 +1,33 @@
-        <!--HTML Head Elements Cheat Sheet-->
-        <!--⚠️ Note: These examples are for learning only 
+<!--HTML Head Elements Cheat Sheet-->
+<!--⚠️ Note: These examples are for learning only 
         and do not represent an actual web page-->
 
- <!doctype html> <!--Defines the document as HTML5-->
- <html> <!--opening tag for HTML-->
-    <!--HTML is the abbreviation for HyperText Markup Language-->
+<!doctype html> <!--Defines the document as HTML5-->
+<html> <!--opening tag for HTML-->
+<!--HTML is the abbreviation for HyperText Markup Language-->
 
 <head> <!-- Head element always comes after html-->
- <!--
+    <!--
 The element head contains metadata about the page,
 Some elements in head:link,meta,style,title.
  -->
-     
-     <title> elements & attributes in head </title>
+
+    <title> elements & attributes in head </title>
     <!--<title> defines the main title of the page that appears in the browser tab-->
 
-     <style> 
+    <style>
         /*<style> is used for CSS,(It will be explained in another file) */
     </style>
-        
-        <meta>
-        <!--<meta> provides metadata about the HTML document,
-        it is a self-closing element, which means it does not need a closing tag-->
-              <!-- Attributes of the <meta> element-->
-    <meta charset="UTF-8">
-    <!--<meta charset> specifies the character encoding used in the page.-->
 
-    <meta name=" description"  content="for explain">
-   <!--<meta name="description"> provides a short summary of the page for search engines,
+    <meta>
+    <!--<meta> provides metadata about the HTML document,
+        it is a self-closing element, which means it does not need a closing tag-->
+    <!-- Attributes of the <meta> element-->
+    <meta charset="UTF-8">
+    <!-- <meta charset>: specifies the character encoding for the browser to display the page correctly.-->
+
+    <meta name=" description" content="for explain">
+    <!--<meta name="description"> provides a short summary of the page for search engines,
    It usually appears as a summary under the page title in Google, Bing, etc.-->
 
     <meta name="keyword" content="html,css">
@@ -39,7 +39,7 @@ Some elements in head:link,meta,style,title.
     but not visible to regular users-->
 
     <meta name="viewport" content="width=device-width,initial-scale:1.0">
-     <!--<meta name="viewport"> controls page display on different devices.
+    <!--<meta name="viewport"> controls page display on different devices.
      (width=device-width) sets page width to match device,(initial-scale=1.0) sets initial 
      zoom to normal size ,Other display options are also available-->
 
@@ -54,40 +54,41 @@ Some elements in head:link,meta,style,title.
 
     <meta http-equiv="refresh" content="5,url=https://elzero.org/study/html-2021-study-plan/">
     <!--redirects the page to the URL after the specified time-->
-   
-   <meta http-equiv="X-UA-Compatible" content="IE=9">
-   <!--ensures the page opens using IE9 even if you are using an older 
+
+    <meta http-equiv="X-UA-Compatible" content="IE=9">
+    <!--ensures the page opens using IE9 even if you are using an older 
    version of Internet Explorer (rarely used & very old)-->
-           
 
 
-      <link>
-      <!--
+
+    <link>
+    <!--
       <link> defines a relationship between the HTML document and an external resource; 
       it is a self-closing element
       -->
-          <!--Attributes of the <link> element-->
-     <link rel="icon">
-     <!--(rel)specifies the relationship between the current page and the linked file-->
-          <!--Example values for rel:-->
-     <link rel="stylesheet"><!--links a CSS file -->
-     <link rel="icon"><!--adds a website icon-->
-     <link rel="manifest"><!--links a manifest file that provides information about the website when installed as an app-->
-     <link rel="preload"><!--tells the browser to load a file (font, script, image...) early, 
+    <!--Attributes of the <link> element-->
+    <link rel="icon">
+    <!--(rel)specifies the relationship between the current page and the linked file-->
+    <!--Example values for rel:-->
+    <link rel="stylesheet"><!--links a CSS file -->
+    <link rel="icon"><!--adds a website icon-->
+    <link rel="manifest">
+    <!--links a manifest file that provides information about the website when installed as an app-->
+    <link rel="preload"><!--tells the browser to load a file (font, script, image...) early, 
      so it is ready when the page needs it, improving loading speed-->
-     <link rel="alternate"><!--(relationship)links an alternate version of the page (e.g., different language), 
+    <link rel="alternate"><!--(relationship)links an alternate version of the page (e.g., different language), 
      helping browsers and search engines show the right version to the user-->
-      
-     <link href="favicon.ico">
-     <!--(Hyper Reference)is used to add the link or path we want to go to-->
-     <link size="20×20">
-     <!--tells the browser the dimensions of the file (usually icons)-->
-     <link type="image/png">
-     <!--tells the browser the file's type or format (rarely used)-->
-     <link media="max-width:600px" >
-     <!--defines the device or condition the linked file is designed for (still used but not common)-->
-     <link crossorigin="anonymous">
-     <!--
+
+    <link href="favicon.ico">
+    <!--(Hyper Reference)is used to add the link or path we want to go to-->
+    <link size="20×20">
+    <!--tells the browser the dimensions of the file (usually icons)-->
+    <link type="image/png">
+    <!--tells the browser the file's type or format (rarely used)-->
+    <link media="max-width:600px">
+    <!--defines the device or condition the linked file is designed for (still used but not common)-->
+    <link crossorigin="anonymous">
+    <!--
      is used when loading files from other servers (like JS, CSS, or images) 
      to control how the browser handles security and access.
      values:
@@ -101,40 +102,41 @@ Some elements in head:link,meta,style,title.
      3-Normal links (<a>) do not need crossorigin.
      -->
     <link integrity="sha384-.......">
-     <!--SRI = Subresource Integrity;ensures the external file has not been changed or tampered,
+    <!--SRI = Subresource Integrity;ensures the external file has not been changed or tampered,
      Works by using a hash (fingerprint) unique to each file,If the file is altered
      the browser blocks it to protect the website,works only with (anonymous) crossorigin-->
 
-     <!-- Note: SRI and crossorigin are important these days and are widely used in modern websites -->
+    <!-- Note: SRI and crossorigin are important these days and are widely used in modern websites -->
 
-    
-          <!--Valid ways to write attributes-->
-      <meta name="description"> <!--double quotes (best practice) -->
-      <meta name='description'><!--single quotes-->
-      <meta name= description><!--valid if the value is a single word but not recommended -->
-      <meta name=description content > <!--invalid-->
 
-     <!--
+    <!--Valid ways to write attributes-->
+    <meta name="description"> <!--double quotes (best practice) -->
+    <meta name='description'><!--single quotes-->
+    <meta name=description><!--valid if the value is a single word but not recommended -->
+    <meta name=description content> <!--invalid-->
+
+    <!--
     some of these attributes are used until now,
     some of them are very old, and none of them are shown
     to the user, but they are important for the browser.
     Search "html head attributes" for more information
      -->
-        
-     
-
-     
-      
-    <body>
-
-      <!-- Body Elements go here-->
-        
 
 
 
 
 
+<body>
 
-        
-    </body>
+    <!-- Body Elements go here-->
+
+
+
+
+
+
+
+
+</body>
+
 </html> <!-- closing tag for HTML-->
