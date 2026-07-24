@@ -3,7 +3,7 @@
      and do not represent an actual web page-->
 
 <!doctype html> <!--Defines the document as HTML5-->
-<html lang="en"> <!--opening tag for HTML , we add (lang) to specify the language of the page content
+<html lang="en" dir="ltr"> <!--opening tag for HTML , we add (lang) to specify the language of the page content
 to improve accessibility and help browsers & search engines understand the page languag . -->
 
 
@@ -91,6 +91,13 @@ to improve accessibility and help browsers & search engines understand the page 
 
      <a href="mailto:@raghad" title="here you can send an email">Contact me</a>
      <!--You can create a clickable email link using (mailto:) so users can contact you-->
+     <a href="Elements in Head (HTML).html" target="_blank" rel="noopener"></a>
+
+     <!-- noopener: Used with target="_blank" to prevent the newly opened page
+        from accessing the original page through window.opener, making it more secure.-->
+
+
+
 
 
      <!--IMG Element-->
@@ -397,6 +404,14 @@ as one group, so any styling applied to the class will affect all of them. -->
                <option value=""></option>
           </datalist>
           <!--provides a searchable list, linked by the input’s list attribute and the datalist’s id. -->
+          <button type=""> </button>
+          <!--
+          <button>: creates a button (more flexible than <input>).
+          type:
+          button = normal button, usually handled with JavaScript.
+          submit = sends the form.
+          reset = restores default values.
+          -->
      </div>
      <br>
      <div>
